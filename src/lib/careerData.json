@@ -6,7 +6,8 @@
     "period": "2020 - Present",
     "description": "Founded and scaling digital innovation studio with proven expertise in modern web technologies. Lead architect on Next.js, TypeScript, and Tailwind CSS solutions for enterprise clients. Recently delivered high-impact projects for Evoke Creative and SailGP, driving measurable business outcomes.",
     "skills": ["React", "Next.js", "TypeScript", "Tailwind CSS", "UI/UX Design", "Full Stack", "Leadership"],
-    "companyUrl": "https://github.com/sg-dev-fe"
+    "companyUrl": "https://github.com/sg-dev-fe",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/c_scale,h_80,w_80,f_auto,q_auto:eco/v1561378466/brandicon_xzpby6.png"
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "period": "2025 - ongoing",
     "description": "Led frontend initiatives for top-tier creative digital agency. Delivered cutting-edge React solutions for Fortune 500 enterprise clients, establishing best practices and mentoring junior developers.",
     "skills": ["React", "Frontend Development", "Web Development", "TypeScript", "UI Implementation"],
-    "companyUrl": "https://www.evokecreative.co.uk/"
+    "companyUrl": "https://www.evokecreative.co.uk/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1765902668/company-logo/evoke-creative-ltd.gif"
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "period": "2023 - 2025",
     "description": "Architected and delivered digital experiences for world's premier competitive sailing championship. Built high-performance, user-centric web applications supporting millions of global viewers and driving fan engagement.",
     "skills": ["React", "Web Development", "Performance", "User Experience", "JavaScript"],
-    "companyUrl": "https://www.sailgp.com/"
+    "companyUrl": "https://www.sailgp.com/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1785937978/company-logo/sailgp.png"
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "period": "2022 - 2023",
     "description": "Contributed to main site rebuild using modern web technologies and NodeJS backend services. Designed and implemented performance-optimized components following SOLID principles. Conducted comprehensive web performance analysis using industry-standard tools. Developed strategic recommendations for JAMstack and cloud-optimized approaches. Collaborated with cross-functional teams to deliver high-quality web solutions.",
     "skills": ["PHP Twig", "SCSS", "JavaScript", "NodeJS", "SQL", "API integrations", "AWS"],
-    "companyUrl": "https://www.agepartnership.co.uk/"
+    "companyUrl": "https://www.agepartnership.co.uk/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1785937978/company-logo/age-partnership.png"
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "period": "2020 - 2022",
     "description": "Executed complete UI overhaul of Park Christmas Savings, upgrading from Bootstrap 2.3 to 4.6. Enhanced UI for iOS and Android applications using hybrid technologies. Led web vitals optimization for multiple high-traffic e-commerce platforms. Implemented microservices architecture for improved application performance. Conducted code reviews and provided technical guidance on modern UI approaches.",
     "skills": ["Java", "JavaScript", "jQuery", "CSS", "SCSS", "Bootstrap", "C#", "MySQL", "WordPress"],
-    "companyUrl": "https://www.appreciategroup.com/"
+    "companyUrl": "https://www.appreciategroup.com/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1785937978/company-logo/park-group-plc-logo.png"
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "period": "2019 - 2020",
     "description": "Refactored application architecture using C# .NET and MVC patterns. Integrated external APIs for graphing, weather information, and visualization components. Developed React components within .NET framework for improved user experience. Implemented continuous integration and deployment pipelines using Jenkins. Collaborated with DevOps team on containerized deployment solutions.",
     "skills": ["C# .NET", "MVC", "React", "HTML5", "CSS", "JavaScript", "Bootstrap 4", "Git", "Jenkins", "SQL Server"],
-    "companyUrl": "https://www.trelleborg.com/"
+    "companyUrl": "https://www.trelleborg.com/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573213740/company-logo/trelleborg-logo.png"
   },
   {
     "id": 7,
@@ -60,7 +66,8 @@
     "period": "2017 - 2020",
     "description": "Developed enterprise-grade applications using VB.NET and ASP.NET. Created data-driven solutions with SQL Server databases. Modified custom .NET client applications for international clients. Implemented secure authentication systems and user management. Provided technical support and documentation for client applications.",
     "skills": ["VB.NET", "ASP.NET", "HTML5", "CSS", "JavaScript", "SQL", "Git", "TFS", "Adobe Creative Suite"],
-    "companyUrl": "https://www.d2isystems.com/"
+    "companyUrl": "https://www.d2isystems.com/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573208357/company-logo/d2i-alt-logo.png"
   },
   {
     "id": 8,
@@ -69,7 +76,8 @@
     "period": "2017 - 2017",
     "description": "Rebuilt front-end components and navigation within .NET framework. Developed SQL scripts and stored procedures for data retrieval and management. Created custom API integrations for mapping and reservation systems. Implemented architecture improvements following industry best practices.",
     "skills": ["Umbraco", "C# .NET", "HTML5", "CSS", "JavaScript", "MVC", "Git", "TFS", "SQL Server"],
-    "companyUrl": "https://www.holidaygems.com/"
+    "companyUrl": "https://www.holidaygems.com/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573204863/company-logo/holidaygems.png"
   },
   {
     "id": 9,
@@ -78,7 +86,8 @@
     "period": "2016 - 2017",
     "description": "Designed and implemented responsive e-commerce interfaces for premium furniture retailer. Optimized user experience driving improved conversion rates and customer satisfaction metrics.",
     "skills": ["Frontend Development", "E-commerce", "Responsive Design", "React", "CSS"],
-    "companyUrl": "https://www.sofology.co.uk/"
+    "companyUrl": "https://www.sofology.co.uk/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573212293/company-logo/sofology-logo.png"
   },
   {
     "id": 10,
@@ -87,7 +96,8 @@
     "period": "2016 - 2016",
     "description": "Engineered enterprise dashboard platforms and advanced reporting systems for fleet management software. Designed intuitive interfaces handling complex logistics data, improving operational efficiency for customers.",
     "skills": ["JavaScript", "Frontend", "Full Stack", "Dashboard Development", "Data Visualization"],
-    "companyUrl": "https://www.fleetsolve.co.uk/"
+    "companyUrl": "https://www.fleetsolve.co.uk/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573208357/company-logo/fleetsolve-logo.png"
   },
   {
     "id": 11,
@@ -96,7 +106,8 @@
     "period": "2015 - 2016",
     "description": "Designed and built sophisticated user interfaces for complex regulatory compliance platforms. Translated intricate compliance requirements into intuitive solutions for enterprise clients across regulated industries.",
     "skills": ["JavaScript", "HTML/CSS", "UI Development", "Responsive Design", "Frontend"],
-    "companyUrl": "https://www.nviron.co.uk/"
+    "companyUrl": "https://www.nviron.co.uk/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573204863/company-logo/nviron-logo.png"
   },
   {
     "id": 12,
@@ -105,7 +116,8 @@
     "period": "2014 - 2015",
     "description": "Built secure, responsive interfaces for investment platforms and client portals in highly regulated financial services environment. Established foundation in modern web development practices and enterprise security standards.",
     "skills": ["JavaScript", "HTML/CSS", "Responsive Design", "Frontend", "Web Development"],
-    "companyUrl": "https://broadstone.co.uk/"
+    "companyUrl": "https://broadstone.co.uk/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1573136052/company-logo/broadstone-logo.png"
   },
   {
     "id": 13,
@@ -114,6 +126,7 @@
     "period": "2013 - 2014",
     "description": "Started professional career in QA testing at award-winning game studio. Contributed to BAFTA Award-winning Tearaway for PlayStation Vita with rigorous quality assurance, bug identification, and gameplay validation. Including localisation testing for English language and other languages. Developed strong attention to detail and understanding of game development lifecycle.",
     "skills": ["QA Testing", "Game Testing", "Bug Tracking", "Quality Assurance", "Attention to Detail"],
-    "companyUrl": "https://tearaway.me/"
+    "companyUrl": "https://tearaway.me/",
+    "logo": "https://res.cloudinary.com/stegault/image/upload/v1785938275/company-logo/ps-eu_qezzzs.png"
   }
 ]

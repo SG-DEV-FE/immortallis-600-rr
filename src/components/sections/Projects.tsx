@@ -12,8 +12,10 @@ interface Project {
   tags: string[];
   image: string;
   link?: string;
+  github?: string;
   color: string;
   year: string;
+  features?: string[];
 }
 
 // Animated Gradient Background Component
@@ -91,50 +93,88 @@ const projects: Project[] = [
   {
     id: '1',
     title: 'My Gaming Library',
-    description: 'Personal gaming collection management and social sharing platform',
-    longDescription: 'A full-stack web application built to catalog and manage gaming collections across multiple platforms. Features include wishlist tracking, collection organization, social sharing capabilities, and friends integration. Built with modern React and database architecture.',
-    category: 'Personal Project',
-    tags: ['React', 'Full Stack', 'Database', 'Social'],
-    image: 'https://res.cloudinary.com/stegault/image/upload/f_auto,q_auto:eco/v1234567890/gaming-library.jpg',
-    link: 'https://mygaminglibrary.com/',
-    color: 'from-purple-500 to-pink-500',
-    year: '2023 - Present',
+    description: 'Full-stack cloud gaming collection platform with social sharing',
+    longDescription: `React app for managing game collections across all platforms. Features game search via RAWG API, wishlist management, barcode scanning, public sharing, and CSV/PDF export. Built with serverless architecture on Netlify.`,
+    category: 'Full-Stack Project',
+    tags: [
+      'React 19.2',
+      'Vite',
+      'Netlify Functions',
+      'Netlify Blobs',
+      'RAWG API',
+      'Netlify Identity',
+      'Quagga2 Barcode'
+    ],
+    image: 'https://res.cloudinary.com/stegault/image/upload/f_auto,q_auto:eco/v1234567890/mygaminglibrary-hero.jpg',
+    link: 'https://www.mygaminglibrary.com/',
+    github: 'https://github.com/SG-DEV-FE/mygaminglibrary',
+    color: 'from-purple-600 to-pink-500',
+    year: '2024 - Present',
+    features: [
+      '🔍 Search 500k+ games',
+      '❤️ Wishlist & tracking',
+      '📸 Barcode scanning',
+      '📤 Export to CSV/PDF',
+      '🌐 Shareable collections',
+    ]
   },
   {
     id: '2',
-    title: 'Tearaway - PlayStation Vita QA',
-    description: 'QA testing and quality assurance for BAFTA Award-winning game',
-    longDescription: 'Contributed quality assurance testing for Tearaway, a critically-acclaimed PlayStation Vita game that won BAFTA Awards. Worked on game testing, bug identification, and validation of gameplay mechanics across multiple platforms.',
-    category: 'Gaming',
-    tags: ['QA Testing', 'Game Testing', 'PlayStation', 'Award-Winning'],
-    image: 'https://res.cloudinary.com/stegault/image/upload/f_auto,q_auto:eco/v1234567890/tearaway-ui.jpg',
-    link: 'https://tearaway.me/',
-    color: 'from-blue-500 to-cyan-500',
-    year: '2013',
+    title: 'SailGP Hospitality Simulator',
+    description: 'Interactive sailing simulator with real-time leaderboards for premium events',
+    longDescription: 'Led frontend development for an interactive sailing simulator used in SailGP hospitality events. Built responsive leaderboard UI with live driver rankings and smooth animations. Integrated 3D map generation, video processing, and coordinated PC specifications for worldwide deployment using Next.js, AWS, BabylonJS, and Rust.',
+    category: 'Professional Project',
+    tags: ['Next.js', 'React', 'BabylonJS', 'AWS', 'Contentful', 'Rust', 'Web3', 'UI/UX'],
+    image: 'https://res.cloudinary.com/stegault/image/upload/f_auto,q_auto:eco/sailgp-simulator.jpg',
+    link: 'https://www.sailgp.com/',
+    color: 'from-blue-600 to-cyan-500',
+    year: '2023 - 2025',
+    features: [
+      '🏎️ Live leaderboards',
+      '✨ Smooth animations',
+      '🗺️ 3D map generation',
+      '🎥 Video processing',
+      '📱 Responsive UI'
+    ]
   },
   {
     id: '3',
-    title: 'Freelance Creative Development',
-    description: 'Custom web solutions for gaming, e-commerce, and creative clients',
-    longDescription: 'Extensive freelance work delivering pixel-perfect designs with smooth animations and advanced CSS interactions. Specialized in React and Vue.js implementations for diverse client needs, from small startups to established brands. Known for attention to detail and performance optimization.',
-    category: 'Freelance',
-    tags: ['React', 'Vue.js', 'CSS', 'Web Design', 'Animation'],
-    image: 'https://res.cloudinary.com/stegault/image/upload/f_auto,q_auto:eco/v1234567890/freelance-work.jpg',
-    link: '#career',
-    color: 'from-emerald-500 to-teal-500',
-    year: '2018 - 2020',
+    title: 'AgePartnership - Content Platform',
+    description: 'Senior Frontend Developer optimizing high-performance content delivery',
+    longDescription: 'Senior Frontend Developer focused on achieving strict Lighthouse performance scores through image and video optimization. Built custom UI components and design assets with PHP/Twig backend. Specialized in web performance, accessibility, and responsive design.',
+    category: 'Professional',
+    tags: ['PHP', 'Twig', 'Web Performance', 'Lighthouse', 'UI/UX', 'Video Optimization', 'Accessibility'],
+    image: 'https://res.cloudinary.com/stegault/image/upload/f_auto,q_auto:eco/agepartnership-preview.jpg',
+    link: 'https://www.agepartnership.co.uk',
+    color: 'from-orange-500 to-amber-500',
+    year: '2022 - 2023',
+    features: [
+      '📊 Lighthouse optimization',
+      '🚀 Video/image loading',
+      '🎨 Custom UI components',
+      '♿ Accessibility standards',
+      '⚡ Web performance'
+    ]
   },
   {
     id: '4',
-    title: 'Sg Dev FE - Founder & UI/UX Developer',
-    description: 'Building innovative digital experiences and creative solutions',
-    longDescription: 'Founded and lead Sg Dev FE, specializing in modern web technologies and user-centric development. Focus areas include Next.js applications, TypeScript architecture, Tailwind CSS design systems, and full-stack web development. Combining design thinking with technical expertise.',
-    category: 'Founder',
-    tags: ['Next.js', 'TypeScript', 'Tailwind', 'Full Stack', 'Leadership'],
+    title: 'Sg Dev FE - Digital Agency',
+    description: 'Founded & lead agency delivering modern web solutions and digital experiences',
+    longDescription: 'Founded Sg Dev FE specializing in modern web technologies and user-centric development. Provide full-stack services: Next.js applications, TypeScript architecture, Tailwind design systems, and cloud infrastructure. Working with startups to established brands.',
+    category: 'Founder & Lead Developer',
+    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Full Stack', 'AWS', 'Web3', 'Leadership'],
     image: 'https://res.cloudinary.com/stegault/image/upload/c_scale,h_400,w_400,f_auto,q_auto:eco/v1561378466/brandicon_xzpby6.png',
     link: 'https://github.com/sg-dev-fe',
+    github: 'https://github.com/sg-dev-fe',
     color: 'from-green-500 to-emerald-500',
     year: '2020 - Present',
+    features: [
+      '🏢 Agency leadership',
+      '🎯 Client management',
+      '💻 Full-stack dev',
+      '📐 Architecture design',
+      '☁️ Cloud infrastructure'
+    ]
   },
 ];
 

@@ -69,7 +69,7 @@ export default function Career() {
                             <img
                               src={exp.logo}
                               alt={exp.company}
-                              className="w-14 h-14 rounded-lg object-cover shadow-md"
+                              className="w-14 h-14 rounded-lg object-contain shadow-md"
                             />
                           )}
                           <div>

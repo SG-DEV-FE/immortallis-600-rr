@@ -9,7 +9,7 @@ export default function Testimonials() {
     author: 'Matt Wilson',
     role: 'CRO at Sitka | Chair: AEV Cross-Association Technology & ESSA Sales Working Groups | Event Tech GTM Strategist',
     rating: 5,
-    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Matt',
+    avatar: 'https://res.cloudinary.com/stegault/image/upload/v1573564622/mr-wilson_w2kzrn.jpg',
     company: 'D2i Systems',
   };
 

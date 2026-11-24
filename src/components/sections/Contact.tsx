@@ -134,8 +134,8 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white">
-      <div className="container mx-auto px-4">
+    <section id="contact" className="py-4 bg-white">
+      <div className="container mx-auto px-4 h-auto">
         <div className="mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
             Get In Touch
