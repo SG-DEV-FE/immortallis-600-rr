@@ -98,7 +98,7 @@ export default function WeatherWidget() {
           // Default to Liverpool, UK coordinates as fallback
           fetchWeatherData(53.4084, -2.9916);
         },
-        { timeout: 5000, maximumAge: 3600000 }
+        { timeout: 10000, maximumAge: 3600000 }
       );
     };
 
