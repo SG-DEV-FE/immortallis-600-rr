@@ -9,6 +9,10 @@ interface FormData {
   subject: string;
   message: string;
   'bot-field'?: string; // honeypot field - must be empty for legitimate submissions
+  'website'?: string; // additional honeypot
+  'phone'?: string; // additional honeypot
+  'company'?: string; // additional honeypot
+  '_timestamp'?: number; // form load timestamp for timing validation
 }
 
 interface FormErrors {
@@ -25,6 +29,10 @@ export default function Contact() {
     subject: '',
     message: '',
     'bot-field': '',
+    'website': '',
+    'phone': '',
+    'company': '',
+    '_timestamp': Date.now(), // Track when form was loaded for timing validation
   });
 
   const [status, setStatus] = useState({
@@ -99,16 +107,27 @@ export default function Contact() {
       const response = await fetch('/.netlify/functions/contact-form', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({
-          'form-name': 'contact',
-          ...formData,
-        }).toString(),
+        body: new URLSearchParams(
+          Object.entries({ 'form-name': 'contact', ...formData })
+            .filter(([, value]) => value !== undefined)
+            .map(([key, value]) => [key, String(value)])
+        ).toString(),
       });
 
       const responseData = await response.json();
 
       if (response.ok) {
-        setFormData({ name: '', email: '', subject: '', message: '', 'bot-field': '' });
+        setFormData({ 
+          name: '', 
+          email: '', 
+          subject: '', 
+          message: '', 
+          'bot-field': '',
+          'website': '',
+          'phone': '',
+          'company': '',
+          '_timestamp': Date.now(),
+        });
         setStatus({
           submitted: true,
           submitting: false,
@@ -166,8 +185,7 @@ export default function Contact() {
               name="contact"
               netlify-honeypot="bot-field"
             >
-              {/* Honeypot field - hidden from users but catches bots */}
-              {/* Bots will fill this field, legitimate users won't see it */}
+              {/* Primary honeypot field - hidden from users but catches basic bots */}
               <div style={{ display: 'none' }} aria-hidden="true">
                 <label htmlFor="bot-field">Don't fill this out if you're human</label>
                 <input
@@ -180,6 +198,53 @@ export default function Contact() {
                   tabIndex={-1}
                 />
               </div>
+
+              {/* Additional honeypot fields to catch more sophisticated bots */}
+              <div style={{ display: 'none' }} aria-hidden="true">
+                <label htmlFor="website">Website</label>
+                <input
+                  type="text"
+                  id="website"
+                  name="website"
+                  value={formData['website']}
+                  onChange={handleChange}
+                  autoComplete="off"
+                  tabIndex={-1}
+                />
+              </div>
+
+              <div style={{ display: 'none' }} aria-hidden="true">
+                <label htmlFor="phone">Phone</label>
+                <input
+                  type="text"
+                  id="phone"
+                  name="phone"
+                  value={formData['phone']}
+                  onChange={handleChange}
+                  autoComplete="off"
+                  tabIndex={-1}
+                />
+              </div>
+
+              <div style={{ display: 'none' }} aria-hidden="true">
+                <label htmlFor="company">Company</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  value={formData['company']}
+                  onChange={handleChange}
+                  autoComplete="off"
+                  tabIndex={-1}
+                />
+              </div>
+
+              {/* Hidden timestamp field for form fill time validation */}
+              <input
+                type="hidden"
+                name="_timestamp"
+                value={formData._timestamp}
+              />
 
               <div className="form-group animate-fade-in">
                 <label htmlFor="name" className="form-label">
